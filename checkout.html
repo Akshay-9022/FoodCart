@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Checkout | Foodify</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/checkout.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--=========================
+HEADER
+==========================-->
+
+<header class="header">
+
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+
+<img src="images/logo/logo.png">
+
+<h2>FoodCart</h2>
+
+</a>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="menu.html">Menu</a></li>
+
+<li><a href="offers.html">Offers</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishCount">0</span>
+
+</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!--=========================
+HERO
+==========================-->
+
+<section class="checkout-hero">
+
+<h1>
+
+Secure Checkout 🔒
+
+</h1>
+
+<p>
+
+Complete your order safely and enjoy fast delivery.
+
+</p>
+
+</section>
+
+<!--=========================
+CHECKOUT
+==========================-->
+
+<section class="checkout-page">
+
+<div class="checkout-left">
+
+<!--=========================
+ADDRESS CARD
+==========================-->
+
+<div class="checkout-card">
+
+<h2>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Delivery Address
+
+</h2>
+
+<div class="input-group">
+
+<input
+type="text"
+id="name"
+placeholder="Full Name">
+
+</div>
+
+<div class="input-group">
+
+<input
+type="tel"
+id="mobile"
+placeholder="Mobile Number">
+
+</div>
+
+<div class="input-group">
+
+<textarea
+id="address"
+placeholder="House No, Street, Area"></textarea>
+
+</div>
+
+<div class="row">
+
+<input
+type="text"
+id="city"
+placeholder="City">
+
+<input
+type="text"
+id="pincode"
+placeholder="Pincode">
+
+</div>
+
+<select id="state">
+
+<option>Select State</option>
+
+<option>Maharashtra</option>
+
+<option>Karnataka</option>
+
+<option>Telangana</option>
+
+<option>Goa</option>
+
+<option>Gujarat</option>
+
+<option>Madhya Pradesh</option>
+
+<option>Delhi</option>
+
+</select>
+
+</div>
+
+<!--=========================
+PAYMENT
+==========================-->
+
+<div class="checkout-card">
+
+<h2>
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payment Method
+
+</h2>
+
+<label class="payment-option">
+
+<input
+type="radio"
+name="payment"
+value="Cash On Delivery"
+checked>
+
+<i class="fa-solid fa-money-bill-wave"></i>
+
+Cash On Delivery
+
+</label>
+
+<label class="payment-option">
+
+<input
+type="radio"
+name="payment"
+value="UPI">
+
+<i class="fa-brands fa-google-pay"></i>
+
+UPI Payment
+
+</label>
+
+<label class="payment-option">
+
+<input
+type="radio"
+name="payment"
+value="Card">
+
+<i class="fa-regular fa-credit-card"></i>
+
+Credit / Debit Card
+
+</label>
+
+<label class="payment-option">
+
+<input
+type="radio"
+name="payment"
+value="Net Banking">
+
+<i class="fa-solid fa-building-columns"></i>
+
+Net Banking
+
+</label>
+
+<label class="payment-option">
+
+<input
+type="radio"
+name="payment"
+value="Wallet">
+
+<i class="fa-solid fa-wallet"></i>
+
+Wallet
+
+</label>
+
+</div>
+
+</div>
+
+<!--=========================
+RIGHT SIDE
+==========================-->
+
+<div class="checkout-right">
+
+<div class="summary-card">
+
+<h2>
+
+Order Summary
+
+</h2>
+
+<div id="checkoutItems">
+
+<!-- JS Render -->
+
+</div>
+
+<hr>
+
+<div class="summary-row">
+
+<span>Subtotal</span>
+
+<b id="subtotal">
+
+₹0
+
+</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>GST (5%)</span>
+
+<b id="gst">
+
+₹0
+
+</b>
+
+</div>
+<div class="summary-row">
+
+<span>Delivery Charge</span>
+
+<b id="delivery">
+
+₹49
+
+</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>Discount</span>
+
+<b id="discount">
+
+-₹0
+
+</b>
+
+</div>
+
+<hr>
+
+<!--=========================
+COUPON
+==========================-->
+
+<div class="coupon-card">
+
+<h3>
+
+<i class="fa-solid fa-tags"></i>
+
+Apply Coupon
+
+</h3>
+
+<div class="coupon-box">
+
+<input
+type="text"
+id="couponCode"
+placeholder="Enter Coupon Code">
+
+<button id="applyCoupon">
+
+Apply
+
+</button>
+
+</div>
+
+</div>
+
+<!--=========================
+ORDER NOTE
+==========================-->
+
+<div class="note-card">
+
+<h3>
+
+<i class="fa-solid fa-note-sticky"></i>
+
+Delivery Note
+
+</h3>
+
+<textarea
+
+id="orderNote"
+
+placeholder="Example: Ring the bell, don't call...">
+
+</textarea>
+
+</div>
+
+<!--=========================
+TOTAL
+==========================-->
+
+<div class="grand-total">
+
+<span>
+
+Grand Total
+
+</span>
+
+<h2 id="grandTotal">
+
+₹0
+
+</h2>
+
+</div>
+
+<!--=========================
+SECURE PAYMENT
+==========================-->
+
+<div class="secure-payment">
+
+<div>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+<span>
+
+100% Secure Payment
+
+</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<span>
+
+Fast Delivery
+
+</span>
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-rotate-left"></i>
+
+<span>
+
+Easy Refund
+
+</span>
+
+</div>
+
+</div>
+
+<!--=========================
+PLACE ORDER
+==========================-->
+
+<button
+
+id="placeOrder"
+
+class="place-order-btn">
+
+<i class="fa-solid fa-lock"></i>
+
+Place Order
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!--=========================
+BOTTOM NAVIGATION
+==========================-->
+
+<nav class="bottom-nav">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Home</span>
+
+</a>
+
+<a href="menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+<a href="offers.html">
+
+<i class="fa-solid fa-tags"></i>
+
+<span>Offers</span>
+
+</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span>Cart</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</nav>
+
+<!--=========================
+TOAST
+==========================-->
+
+<div id="toast"></div>
+
+<!--=========================
+SCRIPT
+==========================-->
+
+<script src="js/checkout.js"></script>
+
+</body>
+</html>

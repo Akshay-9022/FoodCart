@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Foodify | Order Food Online</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+/>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="images/logo/logo.png">
+
+<h2>FoodCart</h2>
+
+</div>
+
+<!-- <div class="location">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<span>Deliver to</span>
+
+<h4>Udgir</h4>
+
+</div> -->
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="menu.html">Menu</a></li>
+
+<li><a href="offers.html">Offers</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="nav-right">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+placeholder="Search Food..."
+id="searchInput">
+
+</div>
+
+<a href="wishlist.html" class="icon">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishCount">0</span>
+
+</a>
+
+<a href="cart.html" class="icon">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+<a href="login.html"
+class="btn login-btn"
+id="loginBtn">
+
+Login
+
+</a>
+<div class="user-menu" id="userMenu" style="display:none;">
+
+    <button id="userBtn" class="user-btn">
+
+        <i class="fa-solid fa-user"></i>
+
+        
+        <span id="userNameNav"></span>
+        <i class="fa-solid fa-chevron-down"></i>
+
+    </button>
+
+    <div id="userDropdown" class="user-dropdown">
+
+        <a href="profile.html">
+            <i class="fa-solid fa-user"></i>
+            My Profile
+        </a>
+
+        <a href="orders.html">
+            <i class="fa-solid fa-box"></i>
+            My Orders
+        </a>
+
+        <a href="wishlist.html">
+            <i class="fa-solid fa-heart"></i>
+            Wishlist
+        </a>
+
+        <hr>
+
+        <a href="#" id="logoutBtn" class="logout">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </a>
+
+    </div>
+
+</div>
+
+
+<div class="menu-btn">
+
+<i class="fa-solid fa-bars"></i>
+
+</div>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<h5>India's No.1 Food Delivery</h5>
+
+<h1>
+
+Order Delicious Food
+
+<br>
+
+From Your
+
+<span>Favourite Restaurants</span>
+
+</h1>
+
+<p>
+
+Fresh Food • Fast Delivery • Best Offers
+
+</p>
+
+<div class="hero-search">
+
+<input
+type="text"
+placeholder="Search restaurants or dishes">
+
+<button>
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+Search
+
+</button>
+
+</div>
+
+<div class="hero-buttons">
+
+<a href="menu.html" class="order-btn">
+
+Order Now
+
+</a>
+
+<a href="offers.html" class="offer-btn">
+
+View Offers
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="images/hero/hero.1jpg.jpg" alt="">
+</div>
+
+</section>
+
+<!-- ================= CATEGORIES ================= -->
+
+<section class="categories">
+
+<div class="title">
+
+<h2>
+
+What's on your mind?
+
+</h2>
+
+</div>
+
+<div class="category-slider">
+
+<div class="category-card">
+
+<img src="images/categories/pizza.jpg">
+
+<h4>Pizza</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/burger.jpg">
+
+<h4>Burger</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/biryani.jpg">
+
+<h4>Biryani</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/dessert.jpg">
+
+<h4>Cakes</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/dosa.jpg">
+
+<h4>Dosa</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/chinese.jpg">
+
+<h4>Chinese</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/drinks.jpg">
+
+<h4>Drinks</h4>
+
+</div>
+
+<div class="category-card">
+
+<img src="images/categories/icecream.jpg">
+
+<h4>Ice Cream</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="js/app.js"></script>
+<!-- ================= FEATURED RESTAURANTS ================= -->
+
+<section class="restaurants">
+
+    <div class="title">
+        <h2>Top Rated Restaurants Near You</h2>
+    </div>
+
+    <div class="restaurant-grid">
+
+        <div class="restaurant-card animate">
+
+            <div class="restaurant-image">
+                <img src="images/restaurants/kfc.jpg" alt="">
+                <div class="discount">50% OFF</div>
+            </div>
+
+            <div class="restaurant-info">
+
+                <h3>KFC</h3>
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    4.5 • 25 mins
+                </div>
+
+                <p>Burger • Chicken • Fast Food</p>
+
+                <div class="delivery">
+                    <span>₹199 for one</span>
+                    <span>Free Delivery</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="restaurant-card animate">
+
+            <div class="restaurant-image">
+                <img src="images/restaurants/dominos.jpg" alt="">
+                <div class="discount">40% OFF</div>
+            </div>
+
+            <div class="restaurant-info">
+
+                <h3>Domino's Pizza</h3>
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    4.7 • 22 mins
+                </div>
+
+                <p>Pizza • Pasta • Garlic Bread</p>
+
+                <div class="delivery">
+                    <span>₹249 for one</span>
+                    <span>Free Delivery</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="restaurant-card animate">
+
+            <div class="restaurant-image">
+                <img src="images/restaurants/subway.jpg" alt="">
+                <div class="discount">30% OFF</div>
+            </div>
+
+            <div class="restaurant-info">
+
+                <h3>Subway</h3>
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    4.6 • 18 mins
+                </div>
+
+                <p>Sandwich • Healthy • Salad</p>
+
+                <div class="delivery">
+                    <span>₹179 for one</span>
+                    <span>Free Delivery</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="restaurant-card animate">
+
+            <div class="restaurant-image">
+                <img src="images/restaurants/pizzahut.jpg" alt="">
+                <div class="discount">55% OFF</div>
+            </div>
+
+            <div class="restaurant-info">
+
+                <h3>Pizza Hut</h3>
+
+                <div class="rating">
+                    <i class="fa-solid fa-star"></i>
+                    4.8 • 28 mins
+                </div>
+
+                <p>Pizza • Cheese Burst • Drinks</p>
+
+                <div class="delivery">
+                    <span>₹299 for one</span>
+                    <span>Free Delivery</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHY CHOOSE US ================= -->
+
+<section class="why-us">
+
+    <div class="title">
+        <h2>Why Choose CraveCart?</h2>
+    </div>
+
+    <div class="why-grid">
+
+        <div class="why-card">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Lightning Fast Delivery</h3>
+            <p>Hot & fresh food delivered within 20–30 minutes.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-bowl-food"></i>
+            <h3>1000+ Food Items</h3>
+            <p>Order from your favourite restaurants anytime.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-percent"></i>
+            <h3>Best Offers</h3>
+            <p>Daily coupons and exclusive cashback offers.</p>
+        </div>
+
+        <div class="why-card">
+            <i class="fa-solid fa-headset"></i>
+            <h3>24×7 Support</h3>
+            <p>Dedicated support whenever you need help.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COUNTER ================= -->
+
+<section class="counter">
+
+    <div class="counter-box">
+
+        <h2>5000+</h2>
+        <p>Daily Orders</p>
+
+    </div>
+
+    <div class="counter-box">
+
+        <h2>350+</h2>
+        <p>Restaurants</p>
+
+    </div>
+
+    <div class="counter-box">
+
+        <h2>1200+</h2>
+        <p>Food Items</p>
+
+    </div>
+
+    <div class="counter-box">
+
+        <h2>4.9★</h2>
+        <p>Customer Rating</p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DOWNLOAD APP ================= -->
+
+<section class="download-app">
+
+    <div class="download-left">
+
+        <h2>Download CraveCart App</h2>
+
+        <p>
+
+            Order food faster, track your delivery live,
+            save favourite restaurants and get exclusive app-only offers.
+
+        </p>
+
+        <div class="store-buttons">
+
+            <a href="#">
+                <img src="images/icons/google-play.png" alt="">
+            </a>
+
+            <a href="#">
+                <img src="images/icons/app-store.png" alt="">
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="download-right">
+
+        <img src="images/banner/mobile-app2.jpg" alt="">
+
+    </div>
+
+</section>
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="reviews">
+
+<div class="title">
+
+<h2>What Our Customers Say</h2>
+
+<p>Trusted by thousands of happy food lovers.</p>
+
+</div>
+
+<div class="review-container">
+
+<div class="review-card">
+
+<img src="images/users/user1.jpg">
+
+<h3>Rahul Sharma</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+
+Amazing food quality and super fast delivery.
+Highly recommended.
+
+</p>
+
+</div>
+
+<div class="review-card">
+
+<img src="images/users/user2.jpg">
+
+<h3>Priya Patil</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+
+Best food ordering website.
+Very smooth experience.
+
+</p>
+
+</div>
+
+<div class="review-card">
+
+<img src="images/users/user3.jpg">
+
+<h3>Akash Verma</h3>
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+
+UI is beautiful.
+Delivery tracking is awesome.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+<div class="title">
+
+<h2>Frequently Asked Questions</h2>
+
+</div>
+
+<div class="faq-box">
+
+<div class="faq-item">
+
+<button>
+
+How long does delivery take?
+
+<span>+</span>
+
+</button>
+
+<div class="answer">
+
+Usually between 20-30 minutes.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button>
+
+Can I cancel my order?
+
+<span>+</span>
+
+</button>
+
+<div class="answer">
+
+Yes, before restaurant accepts it.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button>
+
+How do I track my order?
+
+<span>+</span>
+
+</button>
+
+<div class="answer">
+
+Go to Track Order page.
+
+</div>
+
+</div>
+
+<div class="faq-item">
+
+<button>
+
+Is Cash On Delivery available?
+
+<span>+</span>
+
+</button>
+
+<div class="answer">
+
+Yes. COD is available.
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+<h2>
+
+Get Exclusive Offers
+
+</h2>
+
+<p>
+
+Subscribe to receive latest coupons and food deals.
+
+</p>
+
+<div class="newsletter-box">
+
+<input
+
+type="email"
+
+placeholder="Enter Email Address"
+
+>
+
+<button>
+
+Subscribe
+
+</button>
+
+</div>
+
+</section>
+
+
+
+
+<!-- Floating Cart -->
+
+<a
+
+href="cart.html"
+
+class="floating-cart"
+
+>
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+</a>
+
+
+
+<!-- Mobile Bottom Navigation -->
+
+<div class="bottom-nav">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Home</span>
+
+</a>
+
+<a href="menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+<a href="offers.html">
+
+<i class="fa-solid fa-tags"></i>
+
+<span>Offers</span>
+
+</a>
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span>Wishlist</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</div>
+<!-- ================= TRENDING TODAY ================= -->
+
+<section class="trending">
+
+<div class="title">
+
+<h2>🔥 Trending Today</h2>
+
+<p>Most Ordered Foods Today</p>
+
+</div>
+
+<div class="trending-slider">
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/pizza.jpg">
+
+<span class="badge">BESTSELLER</span>
+
+</div>
+
+<div class="food-info">
+
+<h3>Cheese Burst Pizza</h3>
+
+<p>Domino's Pizza</p>
+
+<div class="food-bottom">
+
+<span>₹249</span>
+
+<button>Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/burger.jpg">
+
+<span class="badge">HOT</span>
+
+</div>
+
+<div class="food-info">
+
+<h3>Chicken Burger</h3>
+
+<p>KFC</p>
+
+<div class="food-bottom">
+
+<span>₹179</span>
+
+<button>Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/biryani.jpg">
+
+<span class="badge">50% OFF</span>
+
+</div>
+
+<div class="food-info">
+
+<h3>Chicken Biryani</h3>
+
+<p>Paradise</p>
+
+<div class="food-bottom">
+
+<span>₹299</span>
+
+<button>Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/cake.jpg">
+
+<span class="badge">NEW</span>
+
+</div>
+
+<div class="food-info">
+
+<h3>Chocolate Cake</h3>
+
+<p>Sweet House</p>
+
+<div class="food-bottom">
+
+<span>₹399</span>
+
+<button>Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= APP FEATURES ================= -->
+
+<section class="features">
+
+<div class="feature">
+
+<i class="fa-solid fa-truck-fast"></i>
+
+<h3>Fast Delivery</h3>
+
+<p>Within 20 Minutes</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h3>Secure Payment</h3>
+
+<p>100% Safe Payment</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-percent"></i>
+
+<h3>Daily Offers</h3>
+
+<p>Save up to 60%</p>
+
+</div>
+
+<div class="feature">
+
+<i class="fa-solid fa-headset"></i>
+
+<h3>24x7 Support</h3>
+
+<p>Always Available</p>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= DOWNLOAD APP BANNER ================= -->
+
+<section class="app-banner">
+
+<div>
+
+<h2>
+
+Download Our App
+
+</h2>
+
+<p>
+
+Order faster and enjoy exclusive app offers.
+
+</p>
+
+<div class="store">
+
+<img src="images/icons/playstore.png">
+
+<img src="images/icons/app-store1.png">
+
+</div>
+
+</div>
+
+
+
+</section>
+
+
+
+<!-- ================= INSTAGRAM GALLERY ================= -->
+
+<section class="gallery">
+
+<div class="title">
+
+<h2>Food Gallery</h2>
+
+</div>
+
+<div class="gallery-grid">
+
+<img src="images/gallery/1.jpg">
+
+<img src="images/gallery/2.jpg">
+
+<img src="images/gallery/3.jpg">
+
+<img src="images/gallery/4.jpg">
+
+<img src="images/gallery/5.jpg">
+
+<img src="images/gallery/6.jpg">
+
+</div>
+
+</section>
+
+
+
+<!-- ================= FLOATING WHATSAPP ================= -->
+
+<a
+
+href="#"
+
+class="whatsapp"
+
+>
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+
+<!-- ================= LOADER ================= -->
+
+<div class="loader">
+
+<div class="loader-circle"></div>
+
+<h2>Foodify</h2>
+
+</div>
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<div class="footer-container">
+
+<div class="footer-logo">
+
+<h2>FoodCart </h2>
+
+<p>
+
+India's Premium Food Ordering Platform.
+
+Fast Delivery.
+
+Fresh Food.
+
+Best Prices.
+
+</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-twitter"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+<a href="#"><i class="fab fa-youtube"></i></a>
+
+</div>
+
+</div>
+
+
+
+<div class="footer-links">
+
+<h3>Company</h3>
+
+<a href="#">About</a>
+
+<a href="#">Careers</a>
+
+<a href="#">Blog</a>
+
+<a href="#">Terms</a>
+
+<a href="#">Privacy Policy</a>
+
+</div>
+
+
+
+<div class="footer-links">
+
+<h3>Support</h3>
+
+<a href="#">Help Center</a>
+
+<a href="#">Track Order</a>
+
+<a href="#">Refund</a>
+
+<a href="#">FAQ</a>
+
+<a href="#">Contact</a>
+
+</div>
+
+
+
+<div class="footer-links">
+
+<h3>Contact</h3>
+
+<p>
+
+📍 Udgir, Maharashtra
+
+</p>
+
+<p>
+
+📞 +91 9022273518
+
+</p>
+
+<p>
+
+✉ support@foodify.com
+
+</p>
+
+<br>
+</div>
+
+</div>
+<div class="copyright">
+
+© 2026 FoodCart.
+
+Made with ❤️ by Akshay Joshi
+
+</div>
+
+</footer>
+<script src="js/index.js"></script>
+</body>
+</html>

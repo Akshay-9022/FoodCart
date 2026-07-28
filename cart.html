@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>My Cart | Foodify</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--==========================
+HEADER
+===========================-->
+
+<header class="header">
+
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+
+<img src="images/logo/logo.png" alt="Foodify">
+
+<h2>FoodCart</h2>
+
+</a>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="menu.html">Menu</a></li>
+
+<li><a href="offers.html">Offers</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishCount">0</span>
+
+</a>
+
+<a href="cart.html" class="active">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!--==========================
+HERO
+===========================-->
+
+<section class="menu-hero">
+
+<div class="menu-content">
+
+<h1>My Cart</h1>
+
+<p>
+
+Review your selected food before placing your order.
+
+</p>
+
+</div>
+
+</section>
+
+<!--==========================
+CART
+===========================-->
+
+<section class="cart-page">
+
+<div class="cart-left"
+
+id="cartContainer">
+
+<!-- JS WILL LOAD CART HERE -->
+
+</div>
+
+<div class="cart-right">
+
+<div class="summary-card">
+
+<h2>
+
+Order Summary
+
+</h2>
+
+<hr>
+
+<div class="summary-row">
+
+<span>Subtotal</span>
+
+<b id="subtotal">₹0</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>GST (5%)</span>
+
+<b id="gst">₹0</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>Delivery</span>
+
+<b id="delivery">₹49</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>Discount</span>
+
+<b id="discount">-₹0</b>
+
+</div>
+
+<hr>
+
+<div class="grand-total">
+
+<span>Total</span>
+
+<h2 id="grandTotal">
+
+₹0
+
+</h2>
+
+</div>
+<!--==========================
+COUPON
+===========================-->
+
+<div class="coupon-card">
+
+<h2>
+
+<i class="fa-solid fa-ticket"></i>
+
+Apply Coupon
+
+</h2>
+
+<div class="coupon-box">
+
+<input
+type="text"
+id="couponCode"
+placeholder="Enter Coupon Code">
+
+<button id="applyCoupon">
+
+Apply
+
+</button>
+
+</div>
+
+<div class="coupon-item">
+
+<h4>WELCOME50</h4>
+
+<p>Flat ₹50 OFF</p>
+
+</div>
+
+<div class="coupon-item">
+
+<h4>FOOD100</h4>
+
+<p>Flat ₹100 OFF</p>
+
+</div>
+
+<div class="coupon-item">
+
+<h4>FREEDEL</h4>
+
+<p>Free Delivery</p>
+
+</div>
+
+</div>
+
+<!--==========================
+CHECKOUT BUTTON
+===========================-->
+
+<a href="checkout.html"
+
+id="checkoutBtn"
+
+class="checkout-btn">
+
+Proceed To Checkout
+
+</a>
+
+<!--==========================
+SECURE PAYMENT
+===========================-->
+
+<div class="secure-box">
+
+<p>
+
+<i class="fa-solid fa-shield-halved"></i>
+
+100% Secure Payment
+
+</p>
+
+</div>
+
+<div class="secure-box">
+
+<p>
+
+<i class="fa-solid fa-truck-fast"></i>
+
+Delivery in 20-30 Minutes
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==========================
+BOTTOM NAVIGATION
+===========================-->
+
+<nav class="bottom-nav">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Home</span>
+
+</a>
+
+<a href="menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+<a href="offers.html">
+
+<i class="fa-solid fa-tags"></i>
+
+<span>Offers</span>
+
+</a>
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span>Wishlist</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</nav>
+
+<!--==========================
+JS
+===========================-->
+
+<script src="js/cart.js"></script>
+<link rel="stylesheet" href="css/cart.css">
+</body>
+
+</html>

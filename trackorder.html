@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Track Order |FoodCart</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--========================
+HEADER
+=========================-->
+
+<header class="header">
+
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+
+<img src="images/logo/logo.png" alt="FoodCart">
+
+<h2>FoodCart</h2>
+
+</a>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="menu.html">Menu</a></li>
+
+<li><a href="offers.html">Offers</a></li>
+
+<li><a href="orders.html">Orders</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishCount">0</span>
+
+</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!--========================
+HERO
+=========================-->
+
+<section class="track-hero">
+
+<h1>
+
+Track Your Order
+
+</h1>
+
+<p>
+
+Your delicious food is on the way 🚴
+
+</p>
+
+</section>
+
+<!--========================
+MAIN
+=========================-->
+
+<section class="track-page">
+
+<div class="track-left">
+
+<!--========================
+LIVE MAP
+=========================-->
+
+<div class="map-card">
+
+<div class="map-header">
+
+<h2>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Live Delivery Tracking
+
+</h2>
+
+<span class="live-dot">
+
+● LIVE
+
+</span>
+
+</div>
+
+<div class="fake-map">
+
+<div class="route-line"></div>
+
+<div class="restaurant-marker">
+
+🍔
+
+</div>
+
+<div class="home-marker">
+
+🏠
+
+</div>
+
+<div id="bike">
+
+🛵
+
+</div>
+
+</div>
+
+<div class="location-row">
+
+<div>
+
+<h4>Restaurant</h4>
+
+<p>Foodify Kitchen</p>
+
+</div>
+
+<div>
+
+<h4>Delivery Address</h4>
+
+<p id="deliveryAddress">
+
+Loading...
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<!--========================
+ORDER STATUS
+=========================-->
+
+<div class="status-card">
+
+<h2>
+
+Order Status
+
+</h2>
+
+<div class="progress">
+
+<div id="progressBar"></div>
+
+</div>
+
+<div class="timeline">
+
+<div class="step active">
+
+<div class="circle">
+
+<i class="fa-solid fa-check"></i>
+
+</div>
+
+<div>
+
+<h4>Order Confirmed</h4>
+
+<p>Your order has been confirmed.</p>
+
+</div>
+
+</div>
+
+<div class="step" id="step2">
+
+<div class="circle">
+
+<i class="fa-solid fa-utensils"></i>
+
+</div>
+
+<div>
+
+<h4>Preparing Food</h4>
+
+<p>Restaurant is preparing your meal.</p>
+
+</div>
+
+</div>
+
+<div class="step" id="step3">
+
+<div class="circle">
+
+<i class="fa-solid fa-motorcycle"></i>
+
+</div>
+
+<div>
+
+<h4>Out For Delivery</h4>
+
+<p>Your rider is on the way.</p>
+
+</div>
+
+</div>
+
+<div class="step" id="step4">
+
+<div class="circle">
+
+<i class="fa-solid fa-house"></i>
+
+</div>
+
+<div>
+
+<h4>Delivered</h4>
+
+<p>Enjoy your meal ❤️</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!--========================
+RIGHT SIDE
+=========================-->
+
+<div class="track-right">
+
+<!-- ETA -->
+
+<div class="eta-card">
+
+<h3>
+
+Estimated Arrival
+
+</h3>
+
+<h1 id="etaTime">
+
+20 min
+
+</h1>
+
+<p>
+
+Arriving Soon
+
+</p>
+
+</div>
+
+<!-- Rider -->
+
+<div class="rider-card">
+
+<img
+src="images/users/user4.jpg"
+alt="Delivery Boy"
+class="rider-img">
+
+<h2>
+
+Rahul Sharma
+
+</h2>
+
+<p>
+
+Delivery Partner
+
+</p>
+
+<div class="rider-buttons">
+
+<button id="callRider">
+
+<i class="fa-solid fa-phone"></i>
+
+Call
+
+</button>
+
+<button id="chatRider">
+
+<i class="fa-solid fa-comment"></i>
+
+Chat
+
+</button>
+
+</div>
+
+</div>
+<!--========================
+ORDER SUMMARY
+=========================-->
+
+<div class="summary-card">
+
+<h2>
+
+<i class="fa-solid fa-receipt"></i>
+
+Order Summary
+
+</h2>
+
+<div id="orderItems">
+
+<!-- JS Will Load Items -->
+
+</div>
+
+<hr>
+
+<div class="summary-row">
+
+<span>Subtotal</span>
+
+<b id="subTotal">
+
+₹0
+
+</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>Delivery Fee</span>
+
+<b>
+
+₹49
+
+</b>
+
+</div>
+
+<div class="summary-row">
+
+<span>GST</span>
+
+<b id="gstTotal">
+
+₹0
+
+</b>
+
+</div>
+
+<hr>
+
+<div class="grand-total">
+
+<span>Total</span>
+
+<h2 id="grandTotal">
+
+₹0
+
+</h2>
+
+</div>
+
+</div>
+
+<!--========================
+PAYMENT DETAILS
+=========================-->
+
+<div class="payment-card">
+
+<h2>
+
+<i class="fa-solid fa-credit-card"></i>
+
+Payment
+
+</h2>
+
+<div class="payment-info">
+
+<p>
+
+Method
+
+</p>
+
+<b id="paymentMethod">
+
+Cash On Delivery
+
+</b>
+
+</div>
+
+<div class="payment-info">
+
+<p>
+
+Order ID
+
+</p>
+
+<b id="orderId">
+
+FD000001
+
+</b>
+
+</div>
+
+</div>
+
+<!--========================
+DELIVERY ADDRESS
+=========================-->
+
+<div class="address-card">
+
+<h2>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Delivery Address
+
+</h2>
+
+<p id="fullAddress">
+
+Loading...
+
+</p>
+
+</div>
+
+<!--========================
+RATE DELIVERY
+=========================-->
+
+<div class="rating-card">
+
+<h2>
+
+Rate Delivery
+
+</h2>
+
+<div class="stars">
+
+<i class="fa-regular fa-star"></i>
+
+<i class="fa-regular fa-star"></i>
+
+<i class="fa-regular fa-star"></i>
+
+<i class="fa-regular fa-star"></i>
+
+<i class="fa-regular fa-star"></i>
+
+</div>
+
+<button id="submitRating">
+
+Submit Review
+
+</button>
+
+</div>
+
+<!--========================
+ACTION BUTTONS
+=========================-->
+
+<div class="track-actions">
+
+<button id="reorderBtn">
+
+<i class="fa-solid fa-rotate-right"></i>
+
+Reorder
+
+</button>
+
+<button id="cancelOrder">
+
+<i class="fa-solid fa-xmark"></i>
+
+Cancel Order
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!--========================
+BOTTOM NAV
+=========================-->
+
+<nav class="bottom-nav">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Home</span>
+
+</a>
+
+<a href="menu.html">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-bag-shopping"></i>
+
+<span>Orders</span>
+
+</a>
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span>Wishlist</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</nav>
+
+<script src="js/trackorder.js"></script>
+
+</body>
+</html>

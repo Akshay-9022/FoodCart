@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Successful | Foodify</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+
+<img src="images\logo\logo.png">
+
+<h2>FoodCart</h2>
+
+</a>
+
+</nav>
+
+</header>
+
+<section class="thankyou-section">
+
+<div class="thankyou-card">
+
+<div class="success-icon">
+
+<i class="fa-solid fa-circle-check"></i>
+
+</div>
+
+<h1>
+
+Order Placed Successfully 🎉
+
+</h1>
+
+<p>
+
+Thank you for ordering with Foodify.
+
+Your delicious food is now being prepared.
+
+</p>
+
+<div class="order-info">
+
+<div>
+
+<h4>Order ID</h4>
+
+<span id="orderId">
+
+FD000001
+
+</span>
+
+</div>
+
+<div>
+
+<h4>Status</h4>
+
+<span id="orderStatus">
+
+Preparing 🍳
+
+</span>
+
+</div>
+
+<div>
+
+<h4>Estimated Delivery</h4>
+
+<span>
+
+20 - 30 Minutes
+
+</span>
+
+</div>
+
+</div>
+
+<div class="thankyou-buttons">
+
+<a
+href="orders.html"
+class="checkout-btn">
+
+Track Order
+
+</a>
+
+<a
+href="menu.html"
+class="secondary-btn">
+
+Order More Food
+
+</a>
+
+<a
+href="index.html"
+class="secondary-btn">
+
+Back To Home
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+<section class="recommend-section">
+
+<h2>
+
+Recommended Foods
+
+</h2>
+
+<div class="food-grid">
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/pizza1.jpg">
+
+</div>
+
+<div class="food-info">
+
+<h3>Cheese Pizza</h3>
+
+<p>Domino's</p>
+
+<div class="food-bottom">
+
+<h2>₹249</h2>
+
+<a href="menu.html" class="add-cart">
+
+Order Again
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/burger1.jpg">
+
+</div>
+
+<div class="food-info">
+
+<h3>Chicken Burger</h3>
+
+<p>Burger King</p>
+
+<div class="food-bottom">
+
+<h2>₹179</h2>
+
+<a href="menu.html" class="add-cart">
+
+Order Again
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="food-card">
+
+<div class="food-image">
+
+<img src="images/foods/biryani1.jpg">
+
+</div>
+
+<div class="food-info">
+
+<h3>Chicken Biryani</h3>
+
+<p>Paradise</p>
+
+<div class="food-bottom">
+
+<h2>₹299</h2>
+
+<a href="menu.html" class="add-cart">
+
+Order Again
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<script>
+
+const orders =
+JSON.parse(localStorage.getItem("orders")) || [];
+
+if(orders.length){
+
+document.getElementById("orderId").innerHTML =
+orders[0].id;
+
+document.getElementById("orderStatus").innerHTML =
+orders[0].status;
+
+}
+
+</script>
+
+</body>
+</html>

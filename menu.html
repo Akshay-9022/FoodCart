@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Foodify | Menu</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+<nav class="navbar">
+
+<a href="index.html" class="logo">
+
+<img src="images/logo/logo.png" alt="FoodCart">
+
+<h2>FoodCart</h2>
+
+</a>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="menu.html" class="active">Menu</a></li>
+
+<li><a href="offers.html">Offers</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<div class="nav-icons">
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span id="wishCount">0</span>
+
+</a>
+
+<a href="cart.html">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= MENU HERO ================= -->
+
+<section class="menu-hero">
+
+<div class="menu-content">
+
+<h1>
+
+Order Delicious Food
+
+</h1>
+
+<p>
+
+Fresh Food • Fast Delivery • Best Restaurants
+
+</p>
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchFood"
+placeholder="Search Food...">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FILTERS ================= -->
+
+<section class="filters">
+
+<button class="filter active" data-category="all">
+
+All
+
+</button>
+
+<button class="filter" data-category="pizza">
+
+Pizza
+
+</button>
+
+<button class="filter" data-category="burger">
+
+Burger
+
+</button>
+
+<button class="filter" data-category="biryani">
+
+Biryani
+
+</button>
+
+<button class="filter" data-category="cake">
+
+Dessert
+
+</button>
+
+<button class="filter" data-category="drinks">
+
+Drinks
+
+</button>
+
+</section>
+
+<!-- ================= FOOD GRID ================= -->
+
+<section class="menu-section">
+
+<div class="food-grid">
+<!-- ================= FOOD CARD 1 ================= -->
+
+<div class="food-card" data-category="pizza">
+
+<div class="food-image">
+
+<img src="images/foods/pizza1.jpg" alt="Pizza">
+
+<span class="badge">BESTSELLER</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+</div>
+
+<div class="food-info">
+
+<h3>Cheese Burst Pizza</h3>
+
+<p>Domino's Pizza</p>
+
+<div class="rating">
+⭐ 4.8 • 25 min
+</div>
+
+<div class="food-bottom">
+
+<h2>₹249</h2>
+
+<button class="add-cart">
+Add
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 2 ================= -->
+
+<div class="food-card" data-category="burger">
+
+<div class="food-image">
+
+<img src="images/foods/burger1.jpg" alt="Burger">
+
+<span class="badge">POPULAR</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+</div>
+
+<div class="food-info">
+
+<h3>Chicken Burger</h3>
+
+<p>Burger King</p>
+
+<div class="rating">
+⭐ 4.6 • 18 min
+</div>
+
+<div class="food-bottom">
+
+<h2>₹179</h2>
+
+<button class="add-cart">
+Add
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 3 ================= -->
+
+<div class="food-card" data-category="biryani">
+
+<div class="food-image">
+
+<img src="images/foods/biryani1.jpg" alt="Biryani">
+
+<span class="badge">HOT</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+</div>
+
+<div class="food-info">
+
+<h3>Chicken Biryani</h3>
+
+<p>Paradise</p>
+
+<div class="rating">
+⭐ 4.9 • 30 min
+</div>
+
+<div class="food-bottom">
+
+<h2>₹299</h2>
+
+<button class="add-cart">
+Add
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 4 ================= -->
+
+<div class="food-card" data-category="cake">
+
+<div class="food-image">
+
+<img src="images/foods/cake1.jpg" alt="Cake">
+
+<span class="badge">NEW</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+</div>
+
+<div class="food-info">
+
+<h3>Chocolate Cake</h3>
+
+<p>Sweet House</p>
+
+<div class="rating">
+⭐ 4.7 • 22 min
+</div>
+
+<div class="food-bottom">
+
+<h2>₹399</h2>
+
+<button class="add-cart">
+Add
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 5 ================= -->
+
+<div class="food-card" data-category="drinks">
+
+<div class="food-image">
+
+<img src="images/foods/coldcoffee1.jpg" alt="Coffee">
+
+<span class="badge">TRENDING</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+
+</div>
+
+<div class="food-info">
+
+<h3>Cold Coffee</h3>
+
+<p>Cafe Coffee Day</p>
+
+<div class="rating">
+⭐ 4.5 • 10 min
+</div>
+
+<div class="food-bottom">
+
+<h2>₹149</h2>
+
+<button class="add-cart">
+Add
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 6 ================= -->
+
+<div class="food-card" data-category="drinks">
+
+<div class="food-image">
+
+<img src="images/foods/shake1.jpg" alt="Milkshake">
+
+<span class="badge">SPECIAL</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Oreo Milkshake</h3>
+
+<p>Shake Factory</p>
+
+<div class="rating">
+⭐ 4.8 • 15 min
+</div>
+
+<div class="food-bottom">
+
+<h2>₹199</h2>
+
+<button class="add-cart">
+Add
+</button>
+
+</div>
+
+</div>
+
+</div>
+<!-- ================= FOOD CARD 7 ================= -->
+
+<div class="food-card" data-category="pizza">
+
+<div class="food-image">
+
+<img src="images/foods/pizza2.jpg" alt="Veg Pizza">
+
+<span class="badge">TOP PICK</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Farmhouse Pizza</h3>
+
+<p>Pizza Hut</p>
+
+<div class="rating">⭐ 4.7 • 24 min</div>
+
+<div class="food-bottom">
+
+<h2>₹329</h2>
+
+<button class="add-cart">Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 8 ================= -->
+
+<div class="food-card" data-category="burger">
+
+<div class="food-image">
+
+<img src="images/foods/burger2.jpg" alt="Burger">
+
+<span class="badge">NEW</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Double Cheese Burger</h3>
+
+<p>Burger King</p>
+
+<div class="rating">⭐ 4.8 • 20 min</div>
+
+<div class="food-bottom">
+
+<h2>₹239</h2>
+
+<button class="add-cart">Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 9 ================= -->
+
+<div class="food-card" data-category="biryani">
+
+<div class="food-image">
+
+<img src="images/foods/biryani2.jpg" alt="Biryani">
+
+<span class="badge">BESTSELLER</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Mutton Biryani</h3>
+
+<p>Behrouz Biryani</p>
+
+<div class="rating">⭐ 4.9 • 32 min</div>
+
+<div class="food-bottom">
+
+<h2>₹389</h2>
+
+<button class="add-cart">Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 10 ================= -->
+
+<div class="food-card" data-category="cake">
+
+<div class="food-image">
+
+<img src="images/foods/icecream1.jpg" alt="Ice Cream">
+
+<span class="badge">POPULAR</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Chocolate Ice Cream</h3>
+
+<p>Baskin Robbins</p>
+
+<div class="rating">⭐ 4.6 • 15 min</div>
+
+<div class="food-bottom">
+
+<h2>₹169</h2>
+
+<button class="add-cart">Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 11 ================= -->
+
+<div class="food-card" data-category="drinks">
+
+<div class="food-image">
+
+<img src="images/foods/mojito.jpg" alt="Mojito">
+
+<span class="badge">COOL</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Virgin Mojito</h3>
+
+<p>Juice Junction</p>
+
+<div class="rating">⭐ 4.5 • 12 min</div>
+
+<div class="food-bottom">
+
+<h2>₹129</h2>
+
+<button class="add-cart">Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ================= FOOD CARD 12 ================= -->
+
+<div class="food-card" data-category="drinks">
+
+<div class="food-image">
+
+<img src="images/foods/frappe.jpg" alt="Frappe">
+
+<span class="badge">SPECIAL</span>
+
+<div class="wishlist-btn">
+    <i class="fa-regular fa-heart"></i>
+</div>
+</div>
+
+<div class="food-info">
+
+<h3>Chocolate Frappe</h3>
+
+<p>Starbucks</p>
+
+<div class="rating">⭐ 4.8 • 14 min</div>
+
+<div class="food-bottom">
+
+<h2>₹249</h2>
+
+<button class="add-cart">Add</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FLOATING CART ================= -->
+
+<a href="cart.html" class="floating-cart">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+</a>
+
+
+<!-- ================= MOBILE NAV ================= -->
+
+<nav class="bottom-nav">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+<span>Home</span>
+
+</a>
+
+<a href="menu.html" class="active">
+
+<i class="fa-solid fa-utensils"></i>
+
+<span>Menu</span>
+
+</a>
+
+<a href="offers.html">
+
+<i class="fa-solid fa-tags"></i>
+
+<span>Offers</span>
+
+</a>
+
+<a href="wishlist.html">
+
+<i class="fa-regular fa-heart"></i>
+
+<span>Wishlist</span>
+
+</a>
+
+<a href="profile.html">
+
+<i class="fa-regular fa-user"></i>
+
+<span>Profile</span>
+
+</a>
+
+</nav>
+
+<script src="js/menu.js"></script>
+
+</body>
+</html>

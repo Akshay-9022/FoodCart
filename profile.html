@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>My Profile |FoodCart</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<link rel="stylesheet"
+href="css/profile.css">
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--==============================
+HEADER
+===============================-->
+
+<header class="header">
+
+<nav class="navbar container">
+
+<a href="index.html"
+class="logo">
+
+<img src="images/app/logo.png"
+alt="Foodify">
+
+<span>FoodCart</span>
+
+</a>
+
+<div class="profile-nav">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-box"></i>
+
+Orders
+
+</a>
+
+<a href="wishlist.html">
+
+<i class="fa-solid fa-heart"></i>
+
+Wishlist
+
+</a>
+
+</div>
+
+</nav>
+
+</header>
+
+<!--==============================
+PROFILE HERO
+===============================-->
+
+<section class="profile-hero">
+
+<div class="hero-overlay"></div>
+
+<div class="profile-card">
+
+<div class="profile-image">
+
+<img src="images/app/user.jpg"
+id="profileImage"
+alt="User">
+
+<button id="changePhoto">
+
+<i class="fa-solid fa-camera"></i>
+
+</button>
+
+</div>
+
+<h2 id="userName">
+
+Loading...
+
+</h2>
+
+<p id="userEmail">
+
+loading@email.com
+
+</p>
+
+<div class="member-badge">
+
+<i class="fa-solid fa-crown"></i>
+
+Premium Food Lover
+
+</div>
+
+</div>
+
+</section>
+
+<!--==============================
+PROFILE INFO
+===============================-->
+
+<section class="profile-container container">
+
+<div class="profile-left">
+
+<div class="info-card">
+
+<h3>
+
+<i class="fa-solid fa-user"></i>
+
+Personal Information
+
+</h3>
+
+<div class="info-row">
+
+<span>Full Name</span>
+
+<strong id="fullName">
+
+Loading...
+
+</strong>
+
+</div>
+
+<div class="info-row">
+
+<span>Email</span>
+
+<strong id="email">
+
+Loading...
+
+</strong>
+
+</div>
+
+<div class="info-row">
+
+<span>Mobile</span>
+
+<strong id="mobile">
+
+Loading...
+
+</strong>
+
+</div>
+
+<div class="info-row">
+
+<span>Joined</span>
+
+<strong id="joined">
+
+Loading...
+
+</strong>
+
+</div>
+
+</div>
+<!--==============================
+PROFILE STATS
+===============================-->
+
+<div class="stats-card">
+
+<h3>
+
+<i class="fa-solid fa-chart-simple"></i>
+
+Your Statistics
+
+</h3>
+
+<div class="stats-grid">
+
+<div class="stat-box">
+
+<i class="fa-solid fa-box"></i>
+
+<h2 id="totalOrders">
+
+0
+
+</h2>
+
+<p>Total Orders</p>
+
+</div>
+
+<div class="stat-box">
+
+<i class="fa-solid fa-heart"></i>
+
+<h2 id="wishlistCount">
+
+0
+
+</h2>
+
+<p>Wishlist</p>
+
+</div>
+
+<div class="stat-box">
+
+<i class="fa-solid fa-star"></i>
+
+<h2>
+
+4.9
+
+</h2>
+
+<p>Rating</p>
+
+</div>
+
+<div class="stat-box">
+
+<i class="fa-solid fa-wallet"></i>
+
+<h2 id="savedMoney">
+
+₹0
+
+</h2>
+
+<p>Total Saved</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!--==============================
+RIGHT SIDE
+===============================-->
+
+<div class="profile-right">
+
+<div class="action-card">
+
+<h3>
+
+<i class="fa-solid fa-bolt"></i>
+
+Quick Actions
+
+</h3>
+
+<a href="orders.html">
+
+<i class="fa-solid fa-box"></i>
+
+<span>My Orders</span>
+
+<i class="fa-solid fa-angle-right"></i>
+
+</a>
+
+<a href="wishlist.html">
+
+<i class="fa-solid fa-heart"></i>
+
+<span>Wishlist</span>
+
+<i class="fa-solid fa-angle-right"></i>
+
+</a>
+
+<a href="trackorder.html">
+
+<i class="fa-solid fa-location-dot"></i>
+
+<span>Track Order</span>
+
+<i class="fa-solid fa-angle-right"></i>
+
+</a>
+
+<a href="offers.html">
+
+<i class="fa-solid fa-tags"></i>
+
+<span>Offers & Coupons</span>
+
+<i class="fa-solid fa-angle-right"></i>
+
+</a>
+
+<a href="contact.html">
+
+<i class="fa-solid fa-headset"></i>
+
+<span>Help & Support</span>
+
+<i class="fa-solid fa-angle-right"></i>
+
+</a>
+
+</div>
+
+<!--==============================
+ADDRESS
+===============================-->
+
+<div class="address-card">
+
+<h3>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Default Address
+
+</h3>
+
+<p id="userAddress">
+
+No address added yet.
+
+</p>
+
+<button class="edit-address">
+
+<i class="fa-solid fa-pen"></i>
+
+Edit Address
+
+</button>
+
+</div>
+<!--==============================
+LOGOUT CARD
+===============================-->
+
+<div class="logout-card">
+
+<h3>
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Account
+
+</h3>
+
+<p>
+
+You're logged in to your Foodify account.
+
+</p>
+
+<button id="logoutBtn" class="logout-btn">
+
+<i class="fa-solid fa-power-off"></i>
+
+Logout
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!--==============================
+FLOATING FOOD ICONS
+===============================-->
+
+<div class="floating-food">
+
+<span>🍔</span>
+
+<span>🍕</span>
+
+<span>🌮</span>
+
+<span>🍟</span>
+
+<span>🥤</span>
+
+<span>🍩</span>
+
+<span>🍗</span>
+
+<span>🌭</span>
+
+</div>
+
+<!--==============================
+FOOTER
+===============================-->
+
+<footer class="footer">
+
+<div class="container">
+
+<div class="footer-logo">
+
+<img src="images/app/logo.png" alt="Foodify">
+
+<h2>FoodCart</h2>
+
+</div>
+
+<p>
+
+© 2026 FoodCart. All Rights Reserved.
+
+</p>
+
+<div class="footer-social">
+
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+
+<a href="#"><i class="fab fa-instagram"></i></a>
+
+<a href="#"><i class="fab fa-x-twitter"></i></a>
+
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+
+</div>
+
+</div>
+
+</footer>
+
+<!--==============================
+PROFILE JS
+===============================-->
+
+<script src="js/profile.js"></script>
+
+</body>
+</html>
